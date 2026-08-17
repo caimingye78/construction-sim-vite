@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Autonomous Construction — 5-Story Site</title>
+    <script type="module" crossorigin src="/construction-sim-vite/assets/index-gRgaTbpA.js"></script>
+    <link rel="stylesheet" crossorigin href="/construction-sim-vite/assets/index-DgG2LB5l.css">
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="scene"></canvas>
+
+      <div id="hud-top">
+        <div class="brand">
+          <span class="dot"></span>
+          <h1>自主工地 · 5 层楼施工模拟</h1>
+        </div>
+        <div id="progress-wrap">
+          <div id="progress-bar"><div id="progress-fill"></div></div>
+          <div id="progress-text">0 / 0 组件</div>
+        </div>
+        <div id="task-text">初始化中…</div>
+      </div>
+
+      <div id="hud-controls">
+        <button id="btn-pause" class="ctl">⏸ 暂停</button>
+        <div class="speed-group">
+          <button data-speed="1" class="ctl speed active">1×</button>
+          <button data-speed="2" class="ctl speed">2×</button>
+          <button data-speed="4" class="ctl speed">4×</button>
+        </div>
+        <button id="btn-reset" class="ctl">↺ 重置</button>
+        <button id="btn-cam" class="ctl">🎥 追踪吊钩</button>
+      </div>
+
+      <div id="hud-log">
+        <div class="log-title">施工日志</div>
+        <div id="log-body"></div>
+      </div>
+
+      <div id="badge">
+        <div>Three.js <span id="renderer-tag"></span> · WebGPU · Rapier</div>
+        <div id="phys-tag">物理引擎: 加载中…</div>
+      </div>
+
+      <div id="banner" class="hidden">
+        <div class="banner-inner">
+          <div class="banner-title">🏗️ 建筑完成！</div>
+          <div class="banner-sub">五层楼自主施工完毕 · 结构验证全部通过</div>
+          <div class="banner-stats" id="banner-stats"></div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
